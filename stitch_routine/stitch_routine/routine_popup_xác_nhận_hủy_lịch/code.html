@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Routine - Xác nhận Hủy lịch</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#141414",
+              "background-light": "#f7f7f7",
+              "background-dark": "#191919",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex items-center justify-center font-display">
+<!-- Background Mockup (Blurred content behind popup) -->
+<div class="fixed inset-0 z-0 flex flex-col pointer-events-none opacity-40">
+<header class="p-4 flex justify-between items-center bg-white border-b border-neutral-200">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+<span class="font-bold text-lg uppercase tracking-widest">Routine</span>
+<span class="material-symbols-outlined">more_horiz</span>
+</header>
+<div class="p-6 space-y-6">
+<div class="h-32 w-full bg-neutral-200 rounded-xl"></div>
+<div class="h-4 w-3/4 bg-neutral-200 rounded"></div>
+<div class="h-4 w-1/2 bg-neutral-200 rounded"></div>
+<div class="grid grid-cols-2 gap-4">
+<div class="h-20 bg-neutral-200 rounded-lg"></div>
+<div class="h-20 bg-neutral-200 rounded-lg"></div>
+</div>
+<div class="h-40 w-full bg-neutral-200 rounded-xl"></div>
+</div>
+</div>
+<!-- Popup Overlay -->
+<div class="fixed inset-0 bg-white/60 dark:bg-black/60 backdrop-blur-sm z-10 flex items-center justify-center p-6">
+<!-- Confirmation Container -->
+<div class="w-full max-w-[340px] bg-white dark:bg-[#141414] rounded-xl shadow-2xl border border-neutral-100 dark:border-neutral-800 flex flex-col overflow-hidden">
+<!-- BottomSheetHandle used as top decorator for minimalist feel -->
+<div class="flex flex-col items-stretch bg-white dark:bg-primary">
+<div class="flex h-6 w-full items-center justify-center">
+<div class="h-1 w-8 rounded-full bg-neutral-200 dark:bg-neutral-700"></div>
+</div>
+</div>
+<!-- HeadlineText Section -->
+<div class="px-8 pt-6 pb-4">
+<h3 class="text-primary dark:text-white tracking-tight text-xl font-semibold leading-snug text-center">
+                    Bạn có chắc chắn muốn hủy lịch hẹn?
+                </h3>
+<p class="text-neutral-500 dark:text-neutral-400 text-sm text-center mt-3 font-normal">
+                    Thao tác này không thể hoàn tác. Bạn sẽ cần đặt lại lịch nếu thay đổi ý định.
+                </p>
+</div>
+<!-- ButtonGroup Section -->
+<div class="flex flex-col gap-3 px-6 py-8">
+<!-- Primary Action: Confirm (Top position for hierarchy in minimalist design) -->
+<button class="w-full h-12 flex items-center justify-center border-2 border-primary dark:border-white rounded-lg bg-transparent text-primary dark:text-white text-base font-bold tracking-wide active:bg-primary active:text-white transition-colors">
+                    Xác nhận hủy
+                </button>
+<!-- Secondary Action: Back -->
+<button class="w-full h-12 flex items-center justify-center border border-neutral-200 dark:border-neutral-700 rounded-lg bg-transparent text-neutral-600 dark:text-neutral-400 text-base font-medium tracking-wide active:bg-neutral-50 transition-colors">
+                    Không
+                </button>
+</div>
+<!-- Visual Spacer / Bottom Safe Area -->
+<div class="h-4 bg-white dark:bg-primary"></div>
+</div>
+</div>
+<!-- UI Context Elements (iOS status bar style placeholders) -->
+<div class="fixed top-0 w-full h-12 px-8 flex justify-between items-center z-50 pointer-events-none">
+<span class="text-sm font-semibold">9:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-symbols-outlined text-sm">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-sm">wifi</span>
+<span class="material-symbols-outlined text-sm">battery_full</span>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Routine Hạng Thành Viên &amp; Đặc Quyền</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "background-light": "#ffffff",
+                        "background-dark": "#111421",
+                    },
+                    fontFamily: {
+                        "display": ["Nunito Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.4rem", "xl": "0.6rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-primary dark:text-white antialiased font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden max-w-[430px] mx-auto border-x border-gray-100 dark:border-gray-800">
+<!-- TopAppBar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-100 dark:border-gray-800">
+<div class="text-primary dark:text-white flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-primary dark:text-white text-lg font-extrabold leading-tight tracking-tight flex-1 text-center uppercase">Thành Viên Routine</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-primary dark:text-white gap-2 text-base font-bold leading-normal min-w-0 p-0">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</div>
+<!-- ProfileHeader -->
+<div class="flex p-6">
+<div class="flex w-full flex-col gap-6 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-24 w-24 border-2 border-black dark:border-white p-1" data-alt="Minimalist black and white profile placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCajfW-xIRd-9zuZc-uKs9XqP3ayoW7DYI3myPs6SwIGX6lROxxwJsrVvEjvab8AH01DVN48TqvWa0pCdjCQDQYDr9vGqyDECTz4eLhpP8cBDRC9mVSF2tS23DPKccWqhcNdB_h9cCGZsyML4j7IhV6JRVP2a90viyTbtfW8IDcxZhC6D1s4AYbFr_3tsyjynD7_dQAKA-5smbXl3mq428VOpJIlata-lkTm1yvQUgeXuv1H4ETPrFAIOqIdt3TOAm0aP-HhGG0cvY");'>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-black text-white rounded-full p-1.5 border-2 border-white">
+<span class="material-symbols-outlined text-sm">stars</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-primary dark:text-white text-xl font-extrabold leading-tight uppercase">Chào, Trần Anh Quân</p>
+<div class="mt-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">verified</span>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-semibold uppercase tracking-widest">Hạng Silver</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ProgressBar (Next Tier Condition) -->
+<div class="flex flex-col gap-3 px-6 py-4 mx-4 bg-gray-50 dark:bg-gray-900 rounded-xl border border-gray-100 dark:border-gray-800">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-primary dark:text-white text-sm font-extrabold uppercase tracking-tight">Tiến trình nâng hạng Gold</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold tracking-tighter uppercase">3.000.000đ / 5.000.000đ</p>
+</div>
+<div class="h-2 w-full bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-black dark:bg-white rounded-full" style="width: 60%;"></div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-[11px] font-medium leading-normal italic">Chi tiêu thêm 2.000.000đ trước 31/12/2024 để nâng hạng Gold.</p>
+</div>
+<!-- Tabs -->
+<div class="mt-8">
+<div class="flex border-b border-gray-100 dark:border-gray-800 px-4 justify-between">
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-gray-400 pb-3 pt-4 flex-1" href="#">
+<span class="material-symbols-outlined mb-1 scale-75">workspace_premium</span>
+<p class="text-[10px] font-extrabold uppercase tracking-widest">Bronze</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-black dark:border-white text-primary dark:text-white pb-3 pt-4 flex-1" href="#">
+<span class="material-symbols-outlined mb-1">workspace_premium</span>
+<p class="text-[10px] font-extrabold uppercase tracking-widest">Silver</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-gray-400 pb-3 pt-4 flex-1" href="#">
+<span class="material-symbols-outlined mb-1 scale-75">workspace_premium</span>
+<p class="text-[10px] font-extrabold uppercase tracking-widest">Gold</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-gray-400 pb-3 pt-4 flex-1" href="#">
+<span class="material-symbols-outlined mb-1 scale-75">workspace_premium</span>
+<p class="text-[10px] font-extrabold uppercase tracking-widest">Platinum</p>
+</a>
+</div>
+</div>
+<!-- SectionHeader -->
+<div class="flex items-center justify-between px-6 pt-8 pb-4">
+<h2 class="text-primary dark:text-white text-lg font-extrabold leading-tight tracking-tight uppercase">Đặc Quyền Silver</h2>
+<div class="h-[1px] flex-1 bg-gray-100 dark:bg-gray-800 ml-4"></div>
+</div>
+<!-- Benefits List (Comparison Style) -->
+<div class="flex flex-col px-6 gap-6 pb-20">
+<!-- Benefit Item -->
+<div class="flex items-start gap-4">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg border border-black dark:border-white">
+<span class="material-symbols-outlined text-primary dark:text-white">percent</span>
+</div>
+<div class="flex flex-col">
+<p class="text-primary dark:text-white text-sm font-extrabold uppercase tracking-tight">Chiết khấu mua sắm</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Giảm 5% trực tiếp trên hóa đơn cho mỗi lần mua sắm tại cửa hàng và online.</p>
+</div>
+</div>
+<!-- Benefit Item -->
+<div class="flex items-start gap-4">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg border border-black dark:border-white">
+<span class="material-symbols-outlined text-primary dark:text-white">cake</span>
+</div>
+<div class="flex flex-col">
+<p class="text-primary dark:text-white text-sm font-extrabold uppercase tracking-tight">Quà tặng sinh nhật</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">E-Voucher giảm giá 20% trong tháng sinh nhật của bạn.</p>
+</div>
+</div>
+<!-- Benefit Item -->
+<div class="flex items-start gap-4">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg border border-black dark:border-white">
+<span class="material-symbols-outlined text-primary dark:text-white">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<p class="text-primary dark:text-white text-sm font-extrabold uppercase tracking-tight">Miễn phí giao hàng</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Miễn phí vận chuyển cho các đơn hàng từ 500.000đ trở lên.</p>
+</div>
+</div>
+<!-- Benefit Item -->
+<div class="flex items-start gap-4">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg border border-black dark:border-white">
+<span class="material-symbols-outlined text-primary dark:text-white">priority_high</span>
+</div>
+<div class="flex flex-col">
+<p class="text-primary dark:text-white text-sm font-extrabold uppercase tracking-tight">Ưu tiên BST mới</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Nhận thông báo và đặt trước các sản phẩm giới hạn sớm hơn 24h.</p>
+</div>
+</div>
+<!-- Upgrade Call to Action -->
+<div class="mt-4 p-6 bg-black text-white rounded-xl flex flex-col items-center gap-4">
+<div class="text-center">
+<p class="text-xs font-bold uppercase tracking-[0.2em] mb-1">Mục tiêu tiếp theo</p>
+<h3 class="text-xl font-extrabold uppercase">Hạng Gold</h3>
+</div>
+<p class="text-center text-xs text-gray-400 leading-relaxed">Nâng cấp để nhận chiết khấu 10% và quà tặng đặc biệt mỗi quý từ Routine.</p>
+<button class="w-full border border-white py-3 rounded-lg text-xs font-extrabold uppercase tracking-widest hover:bg-white hover:text-black transition-colors">
+                    Mua sắm ngay
+                </button>
+</div>
+</div>
+<!-- Footer Padding -->
+<div class="h-10"></div>
+</div>
+</body></html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Routine - Danh sách nhiệm vụ - Bo góc</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "secondary": "#ffffff",
+                        "border-main": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Nunito Sans", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "12px",
+                        "lg": "16px",
+                        "xl": "20px",
+                        "2xl": "24px",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .task-card {
+            border: 1px solid #000000;
+            background-color: #ffffff;
+            border-radius: 16px;
+        }
+        .btn-black {
+            background-color: #000000;
+            color: #ffffff;
+            border-radius: 9999px;
+        }
+        .btn-outline {
+            border: 1px solid #000000;
+            background-color: #ffffff;
+            color: #000000;
+            border-radius: 9999px;
+        }
+        .icon-box {
+            border: 1px solid #000000;
+            border-radius: 12px;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen font-display">
+<nav class="sticky top-0 z-50 bg-white border-b border-black">
+<div class="flex items-center justify-between px-4 h-16">
+<button class="flex items-center justify-center size-10">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-extrabold uppercase tracking-tighter">Danh sách nhiệm vụ</h1>
+<button class="flex items-center justify-center size-10">
+<span class="material-symbols-outlined text-2xl">more_horiz</span>
+</button>
+</div>
+</nav>
+<main class="max-w-md mx-auto pb-32">
+<div class="p-4">
+<div class="task-card p-6 flex justify-between items-end">
+<div>
+<p class="text-xs font-bold uppercase tracking-widest mb-1">Điểm tích lũy</p>
+<h2 class="text-4xl font-extrabold">1,250</h2>
+<span class="text-[10px] font-bold border border-black px-3 py-1 mt-3 inline-block uppercase rounded-full">Routine Member</span>
+</div>
+<div class="size-12 icon-box flex items-center justify-center">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2 px-4 py-2 overflow-x-auto no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center px-6 btn-black text-xs font-bold uppercase tracking-widest">
+                Tất cả
+            </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-6 btn-outline text-xs font-bold uppercase tracking-widest">
+                Đang thực hiện
+            </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-6 btn-outline text-xs font-bold uppercase tracking-widest">
+                Hoàn thành
+            </button>
+</div>
+<div class="px-4 mt-8 space-y-6">
+<h3 class="text-xs font-black uppercase tracking-[0.2em] border-l-4 border-black pl-3">Nhiệm vụ hằng ngày</h3>
+<div class="task-card p-5 space-y-4">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center justify-center icon-box size-12 shrink-0">
+<span class="material-symbols-outlined text-2xl">app_registration</span>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<p class="text-black text-base font-extrabold leading-tight uppercase">Virtual Try-On hằng ngày</p>
+</div>
+<p class="text-black/60 text-sm font-normal mt-1 leading-snug">Thử đồ ảo mỗi ngày để nhận điểm thưởng</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-black/10">
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold uppercase">Chưa bắt đầu</span>
+<span class="text-xs font-black border border-black px-2 py-0.5 rounded-md">+50</span>
+</div>
+<button class="text-black text-xs font-black uppercase flex items-center gap-1 underline underline-offset-4">
+                        Thực hiện ngay
+                    </button>
+</div>
+</div>
+<div class="task-card p-5 space-y-4">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center justify-center icon-box size-12 shrink-0">
+<span class="material-symbols-outlined text-2xl">person_edit</span>
+</div>
+<div class="flex flex-1 flex-col">
+<p class="text-black text-base font-extrabold leading-tight uppercase">Hoàn thiện hồ sơ</p>
+<p class="text-black/60 text-sm font-normal mt-1 leading-snug">Cập nhật thông tin cá nhân của bạn</p>
+</div>
+</div>
+<div class="space-y-3 pt-4 border-t border-black/10">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold uppercase italic">Đang thực hiện</span>
+<span class="text-xs font-black border border-black px-2 py-0.5 rounded-md">+100</span>
+</div>
+<p class="text-black text-xs font-black uppercase">60%</p>
+</div>
+<div class="w-full bg-black/5 h-1.5 rounded-full overflow-hidden">
+<div class="bg-black h-full rounded-full" style="width: 60%;"></div>
+</div>
+</div>
+</div>
+<div class="task-card p-5 space-y-4 bg-gray-50/30">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center justify-center icon-box border-black/30 size-12 shrink-0 bg-white">
+<span class="material-symbols-outlined text-2xl text-black/40">share</span>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<p class="text-black/40 text-base font-extrabold leading-tight uppercase line-through">Chia sẻ với bạn bè</p>
+<div class="flex items-center gap-1 text-black">
+<span class="material-symbols-outlined text-xl">check_circle</span>
+</div>
+</div>
+<p class="text-black/30 text-sm font-normal mt-1 leading-snug">Lan tỏa phong cách Routine đến mọi người</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-black/10">
+<span class="text-xs font-bold uppercase text-black">Hoàn thành</span>
+<span class="text-black/40 text-[10px] font-bold uppercase tracking-wider">Đã nhận điểm</span>
+</div>
+</div>
+<h3 class="text-xs font-black uppercase tracking-[0.2em] border-l-4 border-black pl-3 pt-4">Thành viên mới</h3>
+<div class="task-card p-5 space-y-4">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center justify-center icon-box size-12 shrink-0">
+<span class="material-symbols-outlined text-2xl">groups</span>
+</div>
+<div class="flex flex-1 flex-col">
+<p class="text-black text-base font-extrabold leading-tight uppercase">Theo dõi Routine</p>
+<p class="text-black/60 text-sm font-normal mt-1 leading-snug">Theo dõi chúng tôi trên Facebook &amp; Instagram</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-black/10">
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold uppercase">Chưa bắt đầu</span>
+<span class="text-xs font-black border border-black px-2 py-0.5 rounded-md">+20</span>
+</div>
+<button class="text-black text-xs font-black uppercase flex items-center gap-1 underline underline-offset-4">
+                        Thực hiện ngay
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 bg-white border-t border-black pb-safe-area">
+<div class="flex items-center justify-around h-20 max-w-md mx-auto">
+<button class="flex flex-col items-center gap-1 text-black/40">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[9px] font-black uppercase tracking-tighter">Trang chủ</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-black">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">assignment</span>
+<span class="text-[9px] font-black uppercase tracking-tighter">Nhiệm vụ</span>
+</button>
+<button class="flex flex-col items-center -mt-6">
+<div class="size-14 border-2 border-black bg-white flex items-center justify-center rounded-2xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<span class="material-symbols-outlined text-black text-3xl">qr_code_scanner</span>
+</div>
+</button>
+<button class="flex flex-col items-center gap-1 text-black/40">
+<span class="material-symbols-outlined text-2xl">local_mall</span>
+<span class="text-[9px] font-black uppercase tracking-tighter">Cửa hàng</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-black/40">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[9px] font-black uppercase tracking-tighter">Hồ sơ</span>
+</button>
+</div>
+</footer>
+
+</body></html>

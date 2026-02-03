@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "background-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "sans": ["Nunito Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "12px",
+                        "lg": "16px",
+                        "xl": "20px",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --primary-color: #000000;
+        }
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            background-color: #ffffff;
+        }
+        .neo-stroke {
+            border: 1px solid #000000;
+        }
+        .thin-stroke {
+            border: 0.5px solid #000000;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .streak-fire-large {
+            font-variation-settings: 'FILL' 0, 'wght' 100, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white text-black antialiased">
+<div class="relative flex min-h-screen w-full flex-col max-w-[430px] mx-auto overflow-x-hidden bg-white">
+<header class="sticky top-0 z-50 flex items-center bg-white p-4 justify-between border-b border-black/5">
+<div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios</span>
+</div>
+<h2 class="text-sm font-black uppercase tracking-widest flex-1 text-center pr-10">Chuỗi ngày</h2>
+</header>
+<main class="flex-1 flex flex-col items-center px-6 pt-12 pb-32">
+<div class="relative flex flex-col items-center justify-center w-full mb-12">
+<div class="relative flex items-center justify-center w-56 h-56 mb-2">
+<span class="material-symbols-outlined streak-fire-large text-[180px] text-black">local_fire_department</span>
+<div class="absolute inset-0 flex items-center justify-center pt-10">
+<span class="text-7xl font-black tracking-tighter">10</span>
+</div>
+</div>
+<div class="text-center">
+<h2 class="text-xs font-black uppercase tracking-[0.2em]">Ngày liên tiếp</h2>
+<p class="text-[11px] font-medium text-black/50 mt-2 uppercase tracking-tight">Duy trì thói quen mỗi ngày</p>
+</div>
+</div>
+<div class="w-full neo-stroke p-5 mb-10 bg-white rounded-xl">
+<div class="flex justify-between items-end mb-4">
+<div>
+<span class="text-[10px] font-black uppercase tracking-widest block mb-1">Cột mốc mới</span>
+<span class="text-lg font-black italic">15 NGÀY</span>
+</div>
+<span class="text-[10px] font-bold">+ Quà tặng đặc biệt</span>
+</div>
+<div class="w-full h-1 bg-gray-100 overflow-hidden rounded-full">
+<div class="h-full bg-black rounded-full" style="width: 66.6%;"></div>
+</div>
+<p class="text-[10px] font-medium mt-4 text-black/60 uppercase tracking-wide">Còn 5 ngày để đạt ưu đãi độc quyền</p>
+</div>
+<div class="w-full mb-4">
+<h3 class="text-xs font-black uppercase tracking-widest">Bạn bè cùng chuỗi</h3>
+</div>
+<div class="w-full grid grid-cols-4 gap-4 mb-10">
+<div class="flex flex-col items-center gap-2">
+<div class="relative">
+<div class="w-16 h-16 rounded-full overflow-hidden neo-stroke p-0.5">
+<div class="w-full h-full rounded-full bg-center bg-cover grayscale" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuARxhNIqqZPpEQmr-gYSMJkhA0MJ6xoFDvEMtmkn1PKG5p1mOuyJzdA8b0KocnFI13gTiIEWa5nGSww1rRBv6V1rgsMO43qbil_tktQ_eOW6NUMPlQAloMMZli6AdXHIU_aXrj-NNDYgyNCn-mRC7QuZ2jTdBLucpix5UhN6_njhFmKSwyGYDUFhFm3piBoZiX2I8Xrk0xbmO4vFvuE6poH1ELp0nF_Odr5QUMg68cgNFT3vwHy58KucEPAsL4Woc6YypBCZSTvFUg');"></div>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-white text-black text-[9px] font-black px-1.5 py-0.5 rounded-full neo-stroke flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[10px]">local_fire_department</span> 24
+                        </div>
+</div>
+<span class="text-[10px] font-bold truncate w-full text-center">Linh Le</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="relative">
+<div class="w-16 h-16 rounded-full overflow-hidden neo-stroke p-0.5">
+<div class="w-full h-full rounded-full bg-center bg-cover grayscale" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAR2oB73H2H1lkMISIC-70W1Z8RWlgtMfNGDGM2BxnN7GNQdyQJ5BfqMnNeUpOLlGchCFXc-KitbuHpOzVC-oiGblEw_XzTMFyeD8Sidfv7QLPQtgs9sKK4pR-5fmNcRzFHCzNBxzh3WHXnRw0x9R-0W1V5vc9xGc7WjPjvx0T-UGBLWavpf0rql6_uX1-r27IkvrELwPUnVm8gVZijJf6fjXKJWvpvHtEyzRMPQo00vENj8pYe9BisqHgszK7mwxb75zMUO6xhkH0');"></div>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-white text-black text-[9px] font-black px-1.5 py-0.5 rounded-full neo-stroke flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[10px]">local_fire_department</span> 12
+                        </div>
+</div>
+<span class="text-[10px] font-bold truncate w-full text-center">Tuan Minh</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="relative">
+<div class="w-16 h-16 rounded-full overflow-hidden neo-stroke p-0.5">
+<div class="w-full h-full rounded-full bg-center bg-cover grayscale" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBToY-FMBrVx5LC6r3_7DucAPxan0gjWSfgNflVVlWnV2cqPrA4_jqAK0Jju36UUjct7d_JR2zBzpz7750LH2FuVu6q935YoI6EieV_GIjIBcYCReq3vkKapJq8lUnFQP2t2Bc0hm3esJMTgeBhQ5IrJWnMxiZsEIWIPFN08CybNkTeqqQurxGC8NTDvzJWM6qZGX1TwSuiK4ce_u-bDQdeD3cpBZIZahhSXa2-X3DL_3__a7B4gr6iezcXgitqmm-ADPdf8_tWxwg');"></div>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-white text-black text-[9px] font-black px-1.5 py-0.5 rounded-full neo-stroke flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[10px]">local_fire_department</span> 8
+                        </div>
+</div>
+<span class="text-[10px] font-bold truncate w-full text-center">Ha Anh</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full thin-stroke border-dashed flex items-center justify-center bg-transparent cursor-pointer">
+<span class="material-symbols-outlined text-black/40">add</span>
+</div>
+<span class="text-[10px] font-bold text-black/40 text-center">Thêm</span>
+</div>
+</div>
+<div class="w-full neo-stroke p-4 flex items-start gap-4 rounded-xl">
+<span class="material-symbols-outlined text-black text-xl">calendar_today</span>
+<p class="text-[11px] leading-relaxed uppercase tracking-tight font-semibold">
+                    Đừng để chuỗi bị gián đoạn. Đăng nhập trước 23:59 ngày mai để duy trì ngọn lửa.
+                </p>
+</div>
+</main>
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] p-6 bg-white">
+<button class="w-full py-5 bg-white text-black font-black text-sm rounded-xl neo-stroke active:bg-black active:text-white transition-all uppercase tracking-[0.2em] flex items-center justify-center gap-3">
+                Tiếp tục duy trì
+                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<div class="h-4"></div>
+</div>
+</div>
+
+</body></html>

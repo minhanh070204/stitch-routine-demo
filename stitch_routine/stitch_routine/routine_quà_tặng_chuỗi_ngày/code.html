@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#000000",
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        display: ["Nunito Sans", "sans-serif"],
+                        sans: ["Nunito Sans", "sans-serif"],
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        'DEFAULT': '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '24px',
+                    },
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            min-height: max(884px, 100dvh);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-primary dark:text-white antialiased min-h-screen flex flex-col">
+<div class="px-8 pt-4 flex justify-between items-center w-full">
+<span class="text-sm font-bold">9:41</span>
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-[18px]">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[18px]">battery_full</span>
+</div>
+</div>
+<header class="px-6 pt-4 flex justify-between items-center">
+<button class="p-2 hover:bg-gray-100 dark:hover:bg-zinc-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h1 class="text-sm font-extrabold tracking-widest uppercase">Routine Reward</h1>
+<div class="w-10"></div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center px-8 text-center">
+<div class="mb-6 inline-flex items-center px-4 py-1.5 border border-black dark:border-white rounded-full">
+<span class="material-symbols-outlined text-sm mr-2">stars</span>
+<span class="text-[10px] font-bold tracking-widest uppercase">Mốc Chuỗi 7 Ngày</span>
+</div>
+<div class="relative w-64 h-64 mb-12 flex items-center justify-center">
+<div class="absolute inset-0 border-2 border-black dark:border-white opacity-5 rounded-full scale-110"></div>
+<div class="absolute inset-0 border border-black dark:border-white opacity-10 rounded-full"></div>
+<div class="relative z-10 w-48 h-48 border-4 border-black dark:border-white flex flex-col items-center justify-center bg-white dark:bg-zinc-900 rounded-lg shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] dark:shadow-[8px_8px_0px_0px_rgba(255,255,255,1)]">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-5xl mb-2">confirmation_number</span>
+<span class="text-2xl font-black tracking-tighter uppercase">Voucher</span>
+<span class="text-sm font-medium opacity-60 uppercase">-20% OFF</span>
+</div>
+<div class="absolute -top-10 left-0 w-full h-8 border-4 border-black dark:border-white bg-white dark:bg-zinc-900 -rotate-3 origin-bottom-left shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)] rounded-sm"></div>
+</div>
+</div>
+<div class="space-y-4 max-w-xs mx-auto">
+<h2 class="text-3xl font-black leading-tight">
+                Chúc mừng!<br/>
+                Bạn đã duy trì chuỗi <span class="underline underline-offset-4 decoration-4">7 ngày</span> xuất sắc.
+            </h2>
+<p class="text-sm text-gray-500 dark:text-zinc-400 font-medium">
+                Sự kiên trì của bạn xứng đáng với một phần quà đặc biệt từ Routine.
+            </p>
+</div>
+<div class="mt-10 w-full p-6 border border-black dark:border-white rounded-lg flex items-center justify-between">
+<div class="text-left">
+<p class="text-[10px] font-extrabold uppercase tracking-widest opacity-50">Phần thưởng của bạn</p>
+<p class="text-lg font-bold">Điểm thưởng x2</p>
+</div>
+<span class="material-symbols-outlined text-3xl">bolt</span>
+</div>
+</main>
+<footer class="p-8 space-y-4">
+<button class="w-full bg-black dark:bg-white text-white dark:text-black py-5 text-sm font-extrabold tracking-[0.2em] uppercase transition-transform active:scale-[0.98] rounded-lg shadow-[4px_4px_0px_0px_rgba(0,0,0,0.2)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,0.2)]">
+            Nhận quà và tiếp tục
+        </button>
+<button class="w-full bg-transparent text-black dark:text-white py-2 text-[10px] font-bold tracking-widest uppercase opacity-40 hover:opacity-100 transition-opacity">
+            Bỏ qua lúc này
+        </button>
+</footer>
+<div class="flex justify-center pb-2">
+<div class="w-32 h-1 bg-black dark:bg-white opacity-20 rounded-full"></div>
+</div>
+
+</body></html>

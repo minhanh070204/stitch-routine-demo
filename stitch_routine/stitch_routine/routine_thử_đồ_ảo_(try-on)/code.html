@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Routine Thử đồ ảo - Bo Góc Tối Giản</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito+Sans:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "background-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Nunito Sans", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        .camera-overlay {
+            background: radial-gradient(circle, rgba(255,255,255,0) 0%, rgba(255,255,255,0.2) 100%);
+        }
+        .scan-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #000000, transparent);
+        }
+        .minimal-panel {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid #000000;
+            border-radius: 0.5rem;
+        }
+        .product-card-selected {
+            border: 1px solid #000000;
+            background: #ffffff;
+            border-radius: 0.5rem;
+        }
+        .product-card {
+            border: 1px solid #eeeeee;
+            background: #ffffff;
+            border-radius: 0.5rem;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white text-black overflow-hidden">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[430px] mx-auto border-x border-black/5">
+<div class="absolute inset-0 z-0 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhIH2ZNUtd7w2NxByJbH3J4uDqd_1GS3Q3VQpANUDfqfmuPTfGrGw-znEOPJi0wX-X7A_vwXBYZyWqYD3mQZQt9v_a8pPIJdjg8mwTMh94s2ZV3JUF7eaCKiyoBnGaUZYhYyy-0omFUAUUFbXkLAGT4srDtQJYksRf4ENbnWh5ERrgJUR69mKF16toWy_wwkOpUT9PUL1oobNPLfKVQLcGur7yXJf2lXalMTPqz6JZnEaZUtzrKmv96rDFSQQyTcqutodxiSyVMSI"); filter: grayscale(100%) opacity(0.8);'>
+<div class="camera-overlay absolute inset-0"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-30 pointer-events-none">
+<div class="w-64 h-[75%] border border-dashed border-black rounded-[100px] flex items-center justify-center">
+<span class="material-symbols-outlined text-black text-8xl font-light">person</span>
+</div>
+</div>
+</div>
+<div class="relative z-10 flex items-center bg-white/80 backdrop-blur-md p-4 pb-2 justify-between">
+<button class="text-black flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h2 class="text-black text-sm font-bold leading-tight tracking-[0.2em] flex-1 text-center uppercase">Thử đồ ảo</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center text-black">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+</div>
+<div class="relative z-10 px-4 mt-4">
+<div class="bg-black text-white px-4 py-3 flex items-center gap-3 rounded-lg shadow-lg">
+<div class="size-1.5 rounded-full bg-white"></div>
+<p class="text-[11px] font-bold uppercase tracking-wider leading-normal">Căn chỉnh cơ thể vào khung hình</p>
+</div>
+</div>
+<div class="absolute top-1/2 left-0 w-full z-10 transform -translate-y-1/2">
+<div class="scan-line w-full"></div>
+</div>
+<div class="flex-1"></div>
+<div class="relative z-20 pb-8 pt-4 space-y-4 bg-white/90 backdrop-blur-md border-t border-black/5">
+<div class="px-4">
+<div class="border border-black p-3 flex items-center justify-between rounded-lg">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-xl">workspace_premium</span>
+<p class="text-black text-xs font-bold uppercase tracking-tight">Thử đồ để nhận <span class="underline">50 điểm</span></p>
+</div>
+<span class="material-symbols-outlined text-black text-sm cursor-pointer">close</span>
+</div>
+</div>
+<div class="flex overflow-x-auto no-scrollbar">
+<div class="flex items-stretch px-4 gap-3">
+<div class="flex flex-col gap-2 min-w-28 product-card-selected p-2 transition-all">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover grayscale rounded-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_6zfBNrVZxpGd1JLWjUduB-1KXNLR9ERqgRrzq3sOf78i2WEc7uF3kzQoeOe2wgN2vDud1BEHRsD_sJIx-lL6lPryADVUPjwbT4Iizk92F_SYfR9GvLxkYgrnfso3hVcSJIismN56HWPlLJ9UZ3Z8AuxKH4pcZwPY_C3m-V70Tbp66n-XrzIC_anlcBZmg3aHEJ_KefwsGFfYC9UA4aNRgdKzrWQTtpH8F1vgNJEy01DAmePKxE4q9qCjSNDMnHTlW-rvkAEbPPU");'></div>
+<div class="px-1">
+<p class="text-black text-[10px] font-bold uppercase truncate">Sơ mi Oxford</p>
+<p class="text-black text-[9px] mt-0.5 font-bold italic underline">Đang chọn</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 min-w-28 product-card p-2 opacity-60">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover grayscale rounded-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAkvYf6r34MbOwgwPR1dhuaP4VFaHs1L3EDorf1x4qt4L96JN3cOaIH-p_90rQJ7qF-JqvY4ckrnxunuKGURxdonGWnK-S4d-qyGXNKYV7EIFAoydmBGzxTX9gHBmskPzRVFFUlDU132KrhMqMuCIbhQVEWjXJ0ZYInbH1KPkz0rQckxGdQAs3Hc62VxAWdiNKXgsLG7jyJYjVhcQmBh2VJw9KP6LP7Uex_jBKS8Kn93ViIJ7s-RUM0su5EsGqndGW74GsdrylWwmo");'></div>
+<div class="px-1">
+<p class="text-black text-[10px] uppercase truncate">Áo thun Basic</p>
+<p class="text-black/40 text-[9px] mt-0.5">Thử ngay</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 min-w-28 product-card p-2 opacity-60">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover grayscale rounded-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDxftIi-CmCnsqHyyblUQqNbi-HiqOcDnzk4c2MXTFXN9tFL3W6UpR3o3D4iS_te9hJjPULx_Mk0F3pcPIchIAJIGEt1aO-PlsjsZLAK4Q4IzvJjQEYRfoYKulLaLQgBAB9RwpwkqbLojso1Mdn7kVd7U9zs9eK2U0M8mT1-l68uHQSrcdTPVMT07mUAkjknA2iPKrIrLzmWCk6qlp07AE_GP9QtUxdkFKL9pTnOBOGQxsnghCdTyVcK8A1N7IKY1_G5AvD2qaGbJo");'></div>
+<div class="px-1">
+<p class="text-black text-[10px] uppercase truncate">Quần Jean Slim</p>
+<p class="text-black/40 text-[9px] mt-0.5">Thử ngay</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between px-6 gap-4">
+<button class="flex shrink-0 items-center justify-center size-12 border border-black/10 rounded-lg hover:bg-black/5 transition-colors">
+<span class="material-symbols-outlined text-black">filter_none</span>
+</button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-black text-white py-4 px-6 font-bold uppercase tracking-[0.2em] text-xs transition-all active:scale-95 rounded-lg shadow-md">
+<span class="material-symbols-outlined text-lg">check</span>
+                    Hoàn thành
+                </button>
+<button class="flex shrink-0 items-center justify-center size-12 border border-black/10 rounded-lg hover:bg-black/5 transition-colors">
+<span class="material-symbols-outlined text-black">cached</span>
+</button>
+</div>
+</div>
+<div class="h-1 bg-black/10 w-32 rounded-full self-center mb-2"></div>
+</div>
+
+</body></html>

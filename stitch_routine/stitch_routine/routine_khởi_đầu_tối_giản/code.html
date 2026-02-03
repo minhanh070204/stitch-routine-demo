@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "background-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "sans": ["Nunito Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            background-color: #ffffff;
+        }.routine-logo {
+            display: flex;
+            align-items: center;
+            font-family: sans-serif;font-weight: 700;
+            color: #000000;
+            position: relative;
+        }
+        .routine-logo .char {
+            display: inline-block;
+            line-height: 1;
+        }.char-r {
+            position: relative;
+        }
+        .char-r::before {
+            content: '';
+            position: absolute;
+            left: -100%;
+            top: 50%;
+            width: 100%;
+            height: 3px;
+            background: #000;
+            transform: translateY(-50%);
+        }.char-i-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            margin: 0 -2px;
+        }
+        .char-i-dot {
+            width: 6px;
+            height: 6px;
+            background: #000;
+            margin-bottom: 2px;
+        }
+        .char-i-body {
+            width: 5px;
+            height: 60px;background: #000;
+            margin-top: -2px;
+        }.char-e {
+            position: relative;
+        }
+        .char-e::after {
+            content: '';
+            position: absolute;
+            right: -100%;
+            top: 50%;
+            width: 100%;
+            height: 3px;
+            background: #000;
+            transform: translateY(-50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white text-black">
+<div class="relative flex h-screen w-full flex-col overflow-hidden bg-white">
+<div class="h-12 w-full bg-transparent"></div>
+<div class="flex flex-1 flex-col items-center justify-center px-8">
+<div class="flex flex-col items-center">
+<div class="flex items-center gap-0 scale-90 sm:scale-100">
+<div class="relative flex items-center">
+<div class="w-10 h-[3px] bg-black"></div>
+<span class="text-6xl font-bold tracking-tighter">R</span>
+</div>
+<span class="text-6xl font-bold tracking-tighter">O</span>
+<span class="text-6xl font-bold tracking-tighter">U</span>
+<span class="text-6xl font-bold tracking-tighter">T</span>
+<div class="flex flex-col items-center mx-1">
+<div class="w-2.5 h-2.5 bg-black mb-1"></div>
+<div class="w-2.5 h-20 bg-black"></div>
+</div>
+<span class="text-6xl font-bold tracking-tighter">N</span>
+<div class="relative flex items-center">
+<span class="text-6xl font-bold tracking-tighter">E</span>
+<div class="w-10 h-[3px] bg-black"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col px-10 pb-20 pt-6 justify-center items-center gap-8">
+<button class="group relative flex min-w-[200px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-md h-12 px-10 border border-black bg-transparent text-black text-[13px] font-semibold uppercase leading-normal tracking-[0.2em] transition-all active:opacity-60">
+<span>Khám phá</span>
+</button>
+<div class="h-1.5 w-36 bg-gray-100 rounded-full mb-2"></div>
+</div>
+</div>
+
+</body></html>
